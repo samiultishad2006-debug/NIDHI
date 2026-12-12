@@ -1,19 +1,21 @@
+
 {
- "name": "Nidhi's Little Universe",
- "short_name": "Nidhi's Universe",
- "description": "A little world, created just for you.",
- "start_url": "./",
- "scope": "./",
- "display": "standalone",
- "orientation": "portrait",
- "background_color": "#fff0f6",
- "theme_color": "#f6c6dc",
- "icons": [
-  {
-   "src": "icon.svg",
-   "sizes": "any",
-   "type": "image/svg+xml",
-   "purpose": "any"
-  }
- ]
+  "id": "./",
+  "name": "Nidhi's Little Universe",
+  "short_name": "Nidhi's Universe",
+  "description": "A deam pastel personal universe filled with memories, dreams, music and love.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#fff0f6",
+  "theme_color": "#f6c6dc",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
 }
