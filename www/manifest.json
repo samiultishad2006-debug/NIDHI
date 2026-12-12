@@ -1,0 +1,11 @@
+{
+  "name": "Nidhi’s Little Universe",
+  "short_name": "Nidhi",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#ffe4ef",
+  "theme_color": "#ff7eb6",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

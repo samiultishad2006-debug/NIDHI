@@ -1,51 +1,15 @@
+# Nidhi’s Little Universe 🌸
 
-# 🌸 Nidhi's Little Universe
+Android app built with Capacitor + GitHub Actions.
 
-A dreamy pastel personal dashboard and digital gift.
+- App name: Nidhi’s Little Universe
+- Package ID: com.nidhi.littleuniverse
 
-## Features
+## How to build the APK
+1. Put your real HTML in `www/index.html`.
+2. Upload everything to a GitHub repository (branch `main`).
+3. Open the **Actions** tab → **Build Nidhi Android APK** → **Run workflow**.
+4. When it turns green, open the run, scroll to **Artifacts**, download `Nidhi-Little-Universe-APK`.
+5. Extract the ZIP, copy `app-debug.apk` to your phone and install it.
 
-- Welcome and demo login
-- Music play
-- Personal books library
-- Photos and memories
-- Food diary
-- Dreams and oals
-- Daily routines
-- Personal journal and mood calendar
-- Wishlist
-- Self-care and water tracker
-- Dream garden
-- Secret letter
-- Multiple pastel themes
-- Installable PWA
-- Offline support
-
-## Demo Login
-
-Username: nidi
-
-Password: 262
-
-## How to run
-
-Open index.html using a local development server.
-
-## GitHub Pages
-
-1. Open repository Settings.
-2. Select Pages.
-3. Choose Deploy from a branch.
-4. Select main.
-5. Select / (root).
-6. Click Save.
-
-Your app will be published on GitHub Pages.
-
-## Storage
-
-The demo uses browser localStorage and IndexedDB.
-Data is stored locally and is not automatically synced
-between devices.
-
-This demo login is not secure authentication.
+This is a debug APK (for testing / personal use, not Play Store).
